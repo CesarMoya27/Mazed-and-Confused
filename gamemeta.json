@@ -1,11 +1,7 @@
 {
-    "nombre_juego": "Mazed and Confused",
-    "autores": [
-        "César Moya",
-        "Maiglis Campos",
-        "Moisés Acuña",
-	    "Ender Beltrán"
-    ],
-    "version": "4.0.0",
-    "descripcion": "Minijuego de laberintos inspirado en Mario Party. Los jugadores compiten por la estrella evitando lasers dinámicos."
+    "nombre": "Mazed and Confused",
+    "autores": ["César Moya", "Maiglis Campos", "Moisés Acuña", "Ender Beltrán"],
+    "version": "1.0.0",
+    "descripcion": "Minijuego de laberintos inspirado en Mario Party. Los jugadores compiten por la estrella evitando lasers dinámicos.",
+    "grupo": "Grupo #11"
 }
